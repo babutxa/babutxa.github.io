@@ -275,8 +275,8 @@ figcaption span { display: block; text-wrap: balance; }
         d: () => rect(50, 6, 140, 22, 'inkfill') + tx(120, 21, 'No Risk, No Prompt', 'inv') +
           [['sven', 32], ['joa', 76], ['me', 120], ['reto', 164], ['dan', 208]].map(p => person(p[1], p[0], { s: .9 }) + tx(p[1], 136, WHO[p[0]].n, '')).join('') + path('M14 100 L226 100', '', 'stroke-width:3') },
       { v: ['We laughed, we argued, worked as one:', "I can't remember so much fun."],
-        a: 'Three of the team laughing with arms up next to a whiteboard full of sticky notes.',
-        d: () => rect(140, 14, 88, 72) + [[150, 24, 'var(--amber)'], [176, 22, 'var(--water-soft)'], [200, 30, 'var(--flag-soft)'], [156, 54, 'var(--flag-soft)'], [190, 58, 'var(--amber)']].map(p => '<rect x="' + p[0] + '" y="' + p[1] + '" width="18" height="16" class="s thin" style="fill:' + p[2] + '"></rect>').join('') +
+        a: 'Three of the team laughing with arms up next to a whiteboard full of plain sticky notes.',
+        d: () => rect(140, 14, 88, 72) + [[150, 24, 'var(--surface)'], [176, 22, 'var(--surface)'], [200, 30, 'var(--surface)'], [156, 54, 'var(--surface)'], [190, 58, 'var(--surface)']].map(p => '<rect x="' + p[0] + '" y="' + p[1] + '" width="18" height="16" class="s thin" style="fill:' + p[2] + '"></rect>').join('') +
           arrow(170, 34, 186, 34) + arrow(176, 62, 188, 64) + path('M184 86 L184 ' + G, 'thin') +
           person(30, 'joa', { pose: 'up' }) + person(70, 'me', { pose: 'up' }) + person(110, 'reto', { pose: 'up' }) + tx(50, 34, 'ha!', 'b') + tx(92, 26, 'ha!', 'b') },
       { v: ['We built a voicebot, Salus, who', 'talks health insurance, Swiss German too.'],
